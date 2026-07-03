@@ -1,6 +1,3 @@
 {
-  "version": 2,
-  "env": {
-    "OPENAI_KEY": "@openai-key"
-  }
+  "version": 2
 }
